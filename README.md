@@ -12,16 +12,16 @@
 ## Стек
 
 - Python
-- Pandas — обработка данных
-- Matplotlib — визуализация
-- Requests — работа с API
+- Pandas - обработка данных
+- Matplotlib - визуализация
+- Requests - работа с API
 
 ## Файлы
 
 ```
-hh_api_parser.py       — парсер HH.ru API
-hh_vacancies.csv       — собранные данные
-salary_analysis.png    — график распределения зарплат
+hh_api_parser.py       - парсер HH.ru API
+hh_vacancies.csv       - собранные данные
+salary_analysis.png    - график распределения зарплат
 ```
 
 ## Запуск
